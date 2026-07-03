@@ -1,22 +1,140 @@
-# 💫 About Me:
-Hi, I'm Sumit Tripathi👋<br><br>🚀 Computer Engineering student <br>💻 Passionate about Backend Development & Open Source <br>🌱 Currently learning Node.js, Express.js, MongoDB, Socket.IO & System Design<br>🔭 Building scalable web applications and improving my backend skills  <br>🤝 Always excited to collaborate on open-source projects  <br>⚡ Fun fact: I enjoy fixing bugs... until they create new ones 😄
+<h1 align="center">Hi 👋, I'm Sumit Tripathi</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Backend+Developer;Open+Source+Contributor;Node.js+%7C+Express.js+%7C+MongoDB;Building+Scalable+Web+Applications;Always+Learning+Something+New+🚀" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="320" />
+</p>
+
+---
+
+# 💫 About Me
+
+🚀 Computer Engineering Student
+
+💻 Passionate about **Backend Development** & **Open Source**
+
+🌱 Currently learning
+
+- Node.js
+- Express.js
+- MongoDB
+- Socket.IO
+- System Design
+- Docker
+
+🔭 Currently Building
+- Real-time Chat Application
+- REST APIs
+- Backend Projects
+
+🎯 2026 Goals
+- Crack a Backend Internship
+- Contribute more to Open Source
+- Learn Redis & Docker
+- Learn PostgreSQL
+- Master System Design
+
+⚡ Fun Fact
+
+> I enjoy fixing bugs... until they create new ones 😄
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/sumit-tripathi-28628b278">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://x.com/SumitTr44011812">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="mailto:ttripathi2003@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://sumit-portfolio001.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,redis,docker,git,github,vscode,postman,nginx,aws,vercel" />
+
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=tripathi2003&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false" /> </br> </br>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=tripathi2003&theme=github_dark&hide_border=false" />
+</p>
+<p align="center">
+  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tripathi2003&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
+</p>
+
+---
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sumit-tripathi-28628b278/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/SumitTr44011812) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ttripathi2003@gmail.com) 
+# 🔥 Featured Projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tripathi2003&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=tripathi2003&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tripathi2003&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+🚀 Chat Application (Socket.IO)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+🚀 Portfolio Website
+
+🚀 Blog Website
+
+🚀 UIXplor
+
+---
+
+# 💻 Currently Learning
+
+```text
+██████████░░░░░░░░░  Node.js
+████████░░░░░░░░░░░  Express.js
+███████░░░░░░░░░░░░  MongoDB
+██████░░░░░░░░░░░░░  Docker
+█████░░░░░░░░░░░░░░  Redis
+████░░░░░░░░░░░░░░░  System Design
+```
+
+---
+
+# ✍️ Random Dev Quote
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 👀 Profile Views
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=tripathi2003&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+</p>
+
+---
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:9333ea&height=120&section=footer"/>
+</p>
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=tripathi2003&icon=1&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
