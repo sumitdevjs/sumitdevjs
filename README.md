@@ -84,7 +84,7 @@
   <img width="49%" src="https://streak-stats.demolab.com/?user=sumitdevjs&theme=github_dark&hide_border=false" />
 </p>
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tripathi2003&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
+  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sumitdevjs&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
 </p>
 
 ---
@@ -127,7 +127,7 @@
 # 👀 Profile Views
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=tripathi2003&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+<img src="https://komarev.com/ghpvc/?username=sumitdevjs&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
 </p>
 
 ---
