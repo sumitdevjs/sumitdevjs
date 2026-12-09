@@ -1,7 +1,8 @@
-<h1 align="center">Hi 👋, I'm Sumit Tripathi</h1>
+
+<h1 align="center">Sumit Tripathi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Backend+Developer;Open+Source+Contributor;Node.js+%7C+Express.js+%7C+MongoDB;Building+Scalable+Web+Applications;Always+Learning+Something+New+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend+Developer;Open+Source+Contributor;Node.js+%7C+Express.js+%7C+MongoDB;Building+Things+That+Work;Exploring+What%27s+Under+the+Hood" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -10,42 +11,45 @@
 
 ---
 
-# 💫 About Me
+## About Me
 
-🚀 Computer Engineering Student
+I build backend applications, work with APIs and databases, and enjoy figuring out how things work under the hood.
 
-💻 Passionate about **Backend Development** & **Open Source**
+Most of my work revolves around JavaScript, Node.js, and backend technologies. I'm particularly interested in real-time applications, backend architecture, and designing systems that are easy to maintain and scale.
 
-🌱 **Currently learning**
+When I'm not working on my own projects, you'll usually find me exploring open-source codebases, reading documentation, or debugging something that was supposed to work.
 
-* Node.js
-* Express.js
-* MongoDB
-* Socket.IO
-* System Design
-* Docker
+### What I Work On
 
-🔭 **Currently Building**
+- Backend services and RESTful APIs
+- Real-time applications using Socket.IO
+- Database design and integration
+- Personal projects and open-source contributions
 
-* Real-time Chat Application
-* REST APIs
-* Backend Projects
+### Currently Exploring
 
-🎯 **2026 Goals**
+- Node.js Internals
+- System Design & Backend Architecture
+- Redis & Caching
+- Docker & Containerization
+- PostgreSQL
+- Real-time Communication
 
-* Crack a Backend Internship
-* Contribute more to Open Source
-* Learn Redis & Docker
-* Learn PostgreSQL
-* Master System Design
+### 2026 Goals
 
-⚡ **Fun Fact**
+- Land a backend development internship
+- Contribute to more open-source projects
+- Get comfortable with Redis and Docker
+- Learn PostgreSQL
+- Build a solid foundation in system design
 
-> I enjoy fixing bugs... until they create new ones 😄
+### Fun Fact
+
+> I enjoy fixing bugs until they create new ones.
 
 ---
 
-# 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sumit-tripathi-28628b278">
@@ -64,7 +68,7 @@
 
 ---
 
-# 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,redis,docker,git,github,vscode,postman,nginx,aws,vercel" alt="Tech Stack" />
@@ -72,20 +76,13 @@
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=sumitdevjs&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false" alt="Sumit's GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=sumitdevjs&theme=github_dark&hide_border=false" alt="Sumit's GitHub Streak" />
-</p>
-
 <p align="center">
   <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sumitdevjs&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
 </p>
 
 ---
 
-# 🔥 GitHub Contribution Graph
+## GitHub Contribution Graph
 
 <p align="center">
   <img src="./contrib-heatmap.svg" width="100%" alt="Sumit's GitHub Contribution Graph" />
@@ -93,37 +90,30 @@
 
 ---
 
-# 🚀 Featured Projects
 
-* 🚀 Chat Application (Socket.IO)
-* 🚀 Portfolio Website
-* 🚀 Blog Website
-* 🚀 UIXplor
+## Selected Work
 
----
+- **Real-time Chat Application** — Real-time messaging built with Node.js, Express.js, MongoDB, and Socket.IO.
 
-# 💻 Currently Learning
+- **REST API Development** — Building backend services, working with databases, and designing RESTful APIs.
 
-```text
-██████████░░░░░░░░░  Node.js
-████████░░░░░░░░░░░  Express.js
-███████░░░░░░░░░░░░  MongoDB
-██████░░░░░░░░░░░░░  Docker
-█████░░░░░░░░░░░░░░  Redis
-████░░░░░░░░░░░░░░░  System Design
-```
+- **UIXplor** — A web development project focused on user interfaces.
 
----
+- **Blog Platform** — A web application for publishing and managing content.
 
-# ✍️ Random Dev Quote
+- **Developer Portfolio** — A personal website showcasing my projects, skills, and development journey.
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
+### Open Source & Experiments
+
+- Exploring the Node.js core codebase and its internals.
+- Working on backend development experiments.
+- Exploring caching, database optimization, and system design.
+- Looking for opportunities to contribute to open-source projects.
 
 ---
 
-# 👀 Profile Views
+
+## Profile Views
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sumitdevjs&label=Profile+Views&style=for-the-badge&color=0e75b6" alt="Profile Views" />
